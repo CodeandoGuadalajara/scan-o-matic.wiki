@@ -1,6 +1,7 @@
 ## Notas  
 
-Instalación de OpenCV3 con Python 2.7.  http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/
+Instalación de OpenCV3 con Python 2.7.  http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/  
+
 Entrar cv environment  `mkvirtualenv cv`
 
 Descargar muchas imágenes (Chrome extension)  https://chrome.google.com/webstore/detail/save-all-images/jmolegopjlipmoedaoijpjaddhjjckal?hl=en
