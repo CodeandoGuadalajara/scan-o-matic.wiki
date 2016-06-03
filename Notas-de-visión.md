@@ -5,5 +5,5 @@ Instalación de OpenCV3 con Python 2.7.  http://www.pyimagesearch.com/2015/06/15
 Descargar muchas imágenes (Chrome extension)  https://chrome.google.com/webstore/detail/save-all-images/jmolegopjlipmoedaoijpjaddhjjckal?hl=en
 
 Comando para cambiar la extensión  
-for old in *.com_images; do mv $old `basename $old .txt`.jpg; done
+for old in *.com_images; do mv $old ``basename $old .txt``.jpg; done
 
