@@ -2,7 +2,7 @@ Get y Post con JQuery
 http://www.w3schools.com/jquery/tryit.asp?filename=tryjquery_ajax_get  
 http://www.w3schools.com/jquery/tryit.asp?filename=tryjquery_ajax_post  
 
-_En la pantalla de regreso se despliega lo que app.py manda (está en formato json)_
+_En la pantalla de regreso se despliega lo que app.py manda (está en formato json)_  
 
 ---
 
