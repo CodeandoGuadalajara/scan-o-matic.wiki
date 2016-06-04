@@ -2,7 +2,8 @@ Get y Post con JQuery
 http://www.w3schools.com/jquery/tryit.asp?filename=tryjquery_ajax_get  
 http://www.w3schools.com/jquery/tryit.asp?filename=tryjquery_ajax_post  
 
-/En la pantalla de regreso se despliega lo que app.py manda (está en formato json)/
+_En la pantalla de regreso se despliega lo que app.py manda (está en formato json)_
+
 ---
 
 HTML5 para usar la webcam (links de interés, nada probado aún)  
