@@ -13,3 +13,7 @@ HTML5 para usar la webcam (links de interés, nada probado aún)
 - http://www.html5rocks.com/en/tutorials/getusermedia/intro/  
 - http://www.html5rocks.com/en/tutorials/webrtc/basics/
 - http://stackoverflow.com/questions/9644612/controlling-webcam-via-html5/9646193#9646193
+
+---
+Pendiente de probar
+- http://code.tutsplus.com/tutorials/uploading-files-with-ajax--net-21077
