@@ -11,3 +11,4 @@ HTML5 para usar la webcam (links de interés, nada probado aún)
 - https://github.com/webrtc/samples/tree/gh-pages/src/content/getusermedia/gum  
 - http://www.html5rocks.com/en/tutorials/getusermedia/intro/  
 - http://www.html5rocks.com/en/tutorials/webrtc/basics/
+- http://stackoverflow.com/questions/9644612/controlling-webcam-via-html5/9646193#9646193
