@@ -9,3 +9,9 @@ Descargar muchas imágenes (Chrome extension)  https://chrome.google.com/webstor
 
 Comando para cambiar la extensión  
 for old in *.com_images; do mv $old \`basename $old .txt\`.jpg; done
+---
+
+API de Visión Clarifai
+https://github.com/clarifai/clarifai-python
+https://developer.clarifai.com/guide/#getting-started
+
